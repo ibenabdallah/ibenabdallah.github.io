@@ -1,1 +1,363 @@
-Hello World
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ismail Benabdallah – Senior Android Engineer & KMP/CMP (12 ans d'expérience)">
+  <title>Ismail Benabdallah – Senior Android Engineer & KMP/CMP</title>
+  <style>
+    :root {
+      --navy: #1b2f5b;
+      --accent: #2f6fd6;
+      --text: #1f2430;
+      --muted: #5b6475;
+      --bg: #ffffff;
+      --soft: #f3f6fb;
+      --border: #e1e6ef;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+    header.site {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    header.site .container {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 60px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; color: var(--navy); }
+    nav a { margin-left: 18px; color: var(--muted); font-size: 0.95rem; }
+    nav a:hover { color: var(--accent); }
+
+    .hero { padding: 72px 0 40px; background: linear-gradient(180deg, var(--soft), var(--bg)); }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.8rem; color: var(--accent); font-weight: 600; }
+    h1 { font-size: 2.8rem; margin: 8px 0 4px; color: var(--navy); line-height: 1.15; }
+    .title { font-size: 1.25rem; color: var(--navy); margin: 0 0 16px; font-weight: 500; }
+    .lead { font-size: 1.05rem; color: var(--muted); max-width: 680px; }
+    .info { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 10px 22px; color: var(--muted); font-size: 0.95rem; }
+    .btns { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 8px;
+      border: 1px solid var(--navy); color: var(--navy); font-weight: 600; font-size: 0.95rem;
+    }
+    .btn.primary { background: var(--navy); color: #fff; }
+    .btn:hover { text-decoration: none; opacity: 0.9; }
+
+    section { padding: 48px 0; border-top: 1px solid var(--border); }
+    h2 { color: var(--navy); font-size: 1.6rem; margin: 0 0 24px; }
+    h3 { color: var(--navy); font-size: 1.1rem; margin: 0; }
+
+    .summary p { font-size: 1.05rem; color: var(--text); margin: 0 0 14px; }
+
+    .job { position: relative; padding: 0 0 28px 24px; border-left: 2px solid var(--border); }
+    .job:last-child { padding-bottom: 0; }
+    .job::before {
+      content: ""; position: absolute; left: -7px; top: 6px;
+      width: 12px; height: 12px; border-radius: 50%; background: var(--accent);
+    }
+    .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; }
+    .period { font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
+    .client { color: var(--accent); font-weight: 600; font-size: 0.95rem; margin: 2px 0 8px; }
+    .job p { margin: 0 0 8px; color: var(--muted); }
+    .job ul { margin: 6px 0 10px; padding-left: 20px; }
+    .job li { margin-bottom: 4px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .tag {
+      font-size: 0.78rem; padding: 3px 10px; border-radius: 999px;
+      background: var(--soft); border: 1px solid var(--border); color: var(--navy);
+    }
+
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--soft); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px;
+    }
+    .card ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.95rem; }
+    .card li { margin-bottom: 4px; }
+
+    .edu { display: grid; gap: 14px; }
+    .edu .card strong { color: var(--navy); }
+    .edu .card span { color: var(--muted); font-size: 0.95rem; }
+
+    footer { padding: 32px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+    @media (max-width: 640px) {
+      h1 { font-size: 2.1rem; }
+      nav a { margin-left: 12px; }
+      .job { padding-left: 18px; }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <header class="site">
+    <div class="container">
+      <a class="brand" href="#top">Ismail Benabdallah</a>
+      <nav>
+        <a href="#experience">Expérience</a>
+        <a href="#skills">Compétences</a>
+        <a href="#education">Formation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="container">
+        <div class="eyebrow">Curriculum Vitae</div>
+        <h1>Ismail Benabdallah</h1>
+        <p class="title">Senior Android Engineer &amp; KMP/CMP · 12 ans d'expérience</p>
+        <p class="lead">
+          Senior Android Engineer spécialisé en Kotlin Multiplatform (KMP) et Compose Multiplatform (CMP). Je conçois des refontes cross-plateformes à fort impact : Clean Architecture multi-modulaire, design system Compose, CI/CD GitLab à l'échelle, lecteurs média (ExoPlayer / AVPlayer),
+          Android Auto, CarPlay et accessibilité (a11y). J'accompagne aussi les équipes par le mentoring et une livraison orientée résultats.
+        </p>
+        <ul class="info">
+          <li>📍 France</li>
+          <li>💼 Disponible pour de nouvelles missions</li>
+          <li>🗣 Français · Anglais</li>
+        </ul>
+        <div class="btns">
+          <a class="btn primary" href="mailto:benabdallahismail121@gmail.com">Me contacter</a>
+          <a class="btn" href="https://www.linkedin.com/in/baismail/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/ibenabdallah" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="experience">
+      <div class="container">
+        <h2>Expérience</h2>
+
+        <div class="job">
+          <div class="job-head"><h3>Développeur Android Senior – KMP / Android Auto</h3><span class="period">Depuis 10/2026</span></div>
+          <div class="client">Electra</div>
+          <p>Application qui accompagne les conducteurs de véhicules électriques dans la planification de leurs trajets et la recharge, avec CarPlay et Android Auto. Équipes : 2 Dev Android, 2 Dev iOS, 1 UI/UX, 1 EM, 1 PM — Agile/Scrum.</p>
+          <ul>
+            <li>Expérience de navigation pour Android Auto : bornes le long de l'itinéraire, itinéraires alternatifs, mise à jour du niveau de batterie en cours de trajet, lancement de la recharge.</li>
+            <li>Conformité des hôtes Android Auto : permissions de localisation et de données véhicule, validation de l'hôte, reprise de l'intent de démarrage.</li>
+            <li>Assistant vocal (ElevenLabs) sur Android et Android Auto : démarrage du trajet par la voix, annulation d'écho et utilisation du micro de la voiture.</li>
+            <li>Préparation des releases et déploiement sur Google Play ; tests, code review, lint, suivi Crashlytics.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Kotlin Multiplatform</span><span class="tag">Android Auto</span><span class="tag">CarPlay</span>
+            <span class="tag">Google Navigation SDK</span><span class="tag">ElevenLabs</span><span class="tag">Compose</span>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="job-head"><h3>Tech Lead Mobile – Android / iOS – KMP / CMP</h3><span class="period">06/2024 – 02/2026</span></div>
+          <div class="client">Lagardère News – Europe 1</div>
+          <p>Application mobile d'actualités, audio &amp; vidéo en direct, podcasts et replay. Équipes : 5 Dev, 1 UI/UX, 1 PO, 1 EM, 1 SM — Agile/Scrum.</p>
+          <ul>
+            <li>Pilotage technique : animation des rituels, formalisation de la Definition of Done, accompagnement quotidien des développeurs.</li>
+            <li>Architecture Clean modulaire avec MVVM, design system Compose (design tokens et composants), Navigation Compose.</li>
+            <li>Module Player (ExoPlayer et AVPlayer) avec Google Cast, AirPlay, Android Auto, CarPlay et widgets Android / iOS.</li>
+            <li>Accessibilité (a11y) sur Android et iOS : sémantique, focus, contrastes WCAG, TalkBack, accessibilité média.</li>
+            <li>Pipeline GitLab CI multi-stages (build, lint, tests, signature, distribution) et publication sur Google Play et l'App Store.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">KMP / CMP</span><span class="tag">ExoPlayer</span><span class="tag">AVPlayer</span>
+            <span class="tag">Firebase</span><span class="tag">Ktor</span><span class="tag">Fastlane</span>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="job-head"><h3>Développeur Android Senior</h3><span class="period">11/2022 – 04/2024</span></div>
+          <div class="client">Match Groupe – Meetic</div>
+          <p>Application de rencontres. 4 squads (4 dev, 1 UI/UX, 1 QA, 1 PO, 1 EM chacune), 1 SM — Agile/Scrum.</p>
+          <ul>
+            <li>Mise en place d'un design system Jetpack Compose et migration progressive vers Compose sur les parcours clés.</li>
+            <li>Conception et implémentation d'écrans et de flux en Jetpack Compose, accessibilité et performance UI.</li>
+            <li>Modernisation de modules legacy, amélioration de la testabilité et réduction de la dette technique.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Jetpack Compose</span><span class="tag">Coroutines &amp; Flow</span><span class="tag">Firebase</span><span class="tag">Robolectric</span>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="job-head"><h3>Développeur Android Senior</h3><span class="period">02/2022 – 11/2022</span></div>
+          <div class="client">Deezer – Zen by Deezer</div>
+          <p>Application de bien-être (audio / vidéo, programmes, routines). 9 dev, 1 QA, 1 UI/UX, 1 PO, 1 EM/SM — Agile/Scrum.</p>
+          <ul>
+            <li>Création from scratch : cadrage technique, Clean Architecture et modularisation, choix des technologies.</li>
+            <li>Module Player ExoPlayer (audio &amp; vidéo) avec UI Compose, plein écran et mini-player.</li>
+            <li>Librairie interne d'authentification via Single Sign-On, partagée avec d'autres équipes ; module in-app purchases / subscriptions.</li>
+            <li>Chaîne CI/CD (pipelines, signing, distribution interne) et conformité Didomi.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">ExoPlayer</span><span class="tag">GraphQL (Apollo)</span><span class="tag">Hilt</span><span class="tag">Renovate</span>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="job-head"><h3>Développeur Android Senior</h3><span class="period">01/2021 – 01/2022</span></div>
+          <div class="client">Engie Solutions – Navineo (SAEIV)</div>
+          <p>Système d'aide à l'exploitation et d'information voyageurs : trafic temps réel, communication opérateurs–conducteurs. 5 Dev, 1 UI/UX, 1 PO/SM, 1 PM — Agile/Scrum.</p>
+          <ul>
+            <li>Maintenance, correction d'incidents et amélioration de la stabilité.</li>
+            <li>Mise en place de la Clean Architecture, refonte UI et réécriture de modules pour la testabilité.</li>
+            <li>Nouvelles fonctionnalités sur la nouvelle architecture (listes / détails, performance).</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Clean Architecture</span><span class="tag">MVVM</span><span class="tag">Retrofit</span><span class="tag">Koin</span>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="job-head"><h3>Développeur Android Senior</h3><span class="period">10/2018 – 12/2020</span></div>
+          <div class="client">PSA Group – MyMarque (MyPeugeot, MyDS, MyCitroën, MyOpel, MyVauxhall)</div>
+          <p>Application connectée au véhicule via Bluetooth Low Energy ou la connectivité embarquée. 5 Dev, 1 UI/UX, 1 QA, 1 PO, 1 SM — Agile/Scrum.</p>
+          <ul>
+            <li>Cadrage fonctionnel et technique, choix d'architecture, refactoring pour la lisibilité et la testabilité.</li>
+            <li>Chaîne d'intégration continue TeamCity (build, tests, qualité, distribution interne).</li>
+            <li>Modules télémétrie et état du véhicule, entretien et suivi, services et rendez-vous, commandes à distance.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Bluetooth Low Energy</span><span class="tag">Koin</span><span class="tag">TeamCity</span><span class="tag">Clean Architecture</span>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="job-head"><h3>Ingénieur d'études &amp; développement Android</h3><span class="period">08/2016 – 09/2018</span></div>
+          <div class="client">Streamwide – Team on the Run</div>
+          <p>Outil collaboratif : VoIP (audio / vidéo / PTT), messagerie, processus métiers et géolocalisation temps réel. 6 Dev, 1 PO, 1 PM/SM — Agile/Scrum.</p>
+          <ul>
+            <li>Synchronisation des contacts entreprise avec le backend ; UI dynamiques générées depuis des JSON d'API.</li>
+            <li>Géolocalisation temps réel, VoIP et envoi de fichiers, API REST côté client.</li>
+            <li>Association d'accessoires via Bluetooth Low Energy ; tests unitaires et instrumentés, revues de code.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Java</span><span class="tag">SIP</span><span class="tag">ExoPlayer</span><span class="tag">Google Maps</span>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="job-head"><h3>Ingénieur d'études &amp; développement Android</h3><span class="period">06/2014 – 07/2016</span></div>
+          <div class="client">Belganet Services</div>
+          <p>Trois applications : Taxi To Airport (géolocalisation, réservation, paiement), Tesla Duo (recrutement) et Allo Médecin (recherche de médecins et prise de rendez-vous).</p>
+          <ul>
+            <li>Conception, choix techniques et implémentation UI ; intégration d'API REST.</li>
+            <li>Paiement (PayPal, carte bancaire), notifications temps réel, gestion locale des données (SQLite).</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Java</span><span class="tag">MVP</span><span class="tag">Retrofit</span><span class="tag">Google Maps</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2>Compétences</h2>
+        <div class="skills">
+          <div class="card">
+            <h3>Architecture &amp; conception</h3>
+            <ul>
+              <li>Clean Architecture, MVVM / MVI</li>
+              <li>Modularisation multi-modules</li>
+              <li>Design system Compose</li>
+              <li>Décisions techniques &amp; SOLID</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Langages &amp; plateformes</h3>
+            <ul>
+              <li>Kotlin, Kotlin Multiplatform (KMP)</li>
+              <li>Jetpack Compose, Compose Multiplatform (CMP)</li>
+              <li>Coroutines &amp; Flow, Swift / SwiftUI</li>
+              <li>Android Auto, CarPlay</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Data &amp; réseau</h3>
+            <ul>
+              <li>Room, SQLite, Retrofit, Ktor</li>
+              <li>GraphQL (Apollo), REST / JSON</li>
+              <li>Cache &amp; offline-first</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Média &amp; appareils</h3>
+            <ul>
+              <li>ExoPlayer, AVPlayer (live &amp; VOD)</li>
+              <li>Google Cast, AirPlay</li>
+              <li>Bluetooth Low Energy, NFC, GPS / Google Maps</li>
+              <li>Code-barres &amp; QR Code</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Qualité &amp; tests</h3>
+            <ul>
+              <li>JUnit, MockK, Mokkery, Turbine</li>
+              <li>Robolectric, Espresso</li>
+              <li>Lint, SonarQube, code review</li>
+              <li>Accessibilité (a11y) : TalkBack, WCAG</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>CI/CD &amp; observabilité</h3>
+            <ul>
+              <li>GitLab CI, GitHub Actions, Jenkins, TeamCity</li>
+              <li>Fastlane, Renovate, Gradle</li>
+              <li>Firebase (Crashlytics, Performance, Remote Config)</li>
+              <li>Publication Google Play &amp; App Store</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2>Formation</h2>
+        <div class="edu">
+          <div class="card">
+            <strong>Diplôme National d'Ingénieur en Sciences Appliquées et Technologies (2014)</strong>
+            <span><br>Institut Supérieur d'Informatique, Université El Manar, Tunis</span>
+          </div>
+          <div class="card">
+            <strong>Licence Appliquée en Informatique (2011)</strong>
+            <span><br>Institut Supérieur d'Informatique et de Mathématiques de Monastir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Ouvert aux missions et échanges autour du mobile, de KMP / CMP et de l'architecture.</p>
+        <div class="btns">
+          <a class="btn primary" href="mailto:benabdallahismail121@gmail.com">benabdallahismail121@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/ismail-benabdallah/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/ibenabdallah" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© Ismail Benabdallah · Senior Android Engineer &amp; KMP/CMP</span>
+      <span><a href="#top">Retour en haut ↑</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>
